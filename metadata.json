@@ -1,0 +1,6 @@
+{
+  "name": "Kora Retail",
+  "description": "Web-based e-commerce order and inventory management platform with normalized relational schema, ACID order transactions, administrative analytics, and DBMS demonstration lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
